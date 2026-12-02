@@ -21,13 +21,19 @@ If a `swarm-ready` skill is installed, load it. Otherwise execute the documented
 
 ## Repository starting point
 
-Read: [Rustdesk Install guide](Rustdesk Install guide).
+Read: [Rustdesk Install guide](Rustdesk%20Install%20guide).
 
 Continue an existing approved issue or a clearly scoped user objective after inspecting the source map below. If none is selected, return the smallest useful improvement and its verifier as the handoff; do not begin a portfolio-wide rewrite.
 
 Start with one writer. Add workers only for disjoint changes or independent experiments whose results can be checked separately. Keep shared interfaces and final integration with one owner.
 
 The base above is an inspection snapshot, not a permanent working branch. Refresh the actual target branch, current issues, incumbent worker and applicable nested instructions before editing. Preserve unrelated changes and upstream/fork boundaries.
+
+## Upstream-first engineering
+
+Before writing custom code, check existing project capabilities and inspect any relevant upstream source. Follow local conventions for routine edits; for material choices, also inspect upstream documentation and known failures. Prefer a supported upstream fix or integration. Record the source revision, what you reused or ruled out, and why. When incorporating third-party code, pin the selected version or revision, verify license compatibility and preserve required notices.
+
+For a nontrivial defect, record the reproduction command or inputs and observed failure, then identify the cause. Run the focused regression check on the exact fixed candidate and record its actual result; follow the independent exact-candidate verification step below. Keep private repository content, access details and credentials out of external searches and all reports shared outside the authorized project, including nonpublic third-party reports.
 
 ## Execution logic
 
